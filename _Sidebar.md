@@ -1,5 +1,5 @@
 [Home](Home)
 
-[Open Close Model](Open Close Model)
+[Open Close Model](OpenClose)
 
-[Mitral Regurgitation Model](Mitral Regurgitation Model)
+[Mitral Regurgitation Model](MR)
