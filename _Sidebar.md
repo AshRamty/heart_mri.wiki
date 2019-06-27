@@ -3,9 +3,9 @@
 [Data](Data)
 
 ***
-[Open Close Model](OC)
+[Open Close Model](Open-Close-Model)
 
-[Mitral Regurgitation Model](MR)
+[Mitral Regurgitation Model](Mitral-Regurgitation-Model)
 
 ***
 [Segmentation](Segmentation)
